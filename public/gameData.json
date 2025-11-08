@@ -1,0 +1,1159 @@
+[
+  {
+    "id": "1",
+    "title": "Call of Duty: Warzone",
+    "coverPhoto": "https://plus.unsplash.com/premium_photo-1682097234698-eb9040b2072d?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8Y2FsbCUyMG9mJTIwZHV0eXxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=600",
+    "category": "FPS",
+    "platform": ["PC", "PlayStation", "Xbox"],
+    "systemSupport": ["Windows", "PlayStation 5", "Xbox Series X"],
+    "downloadLink": "https://www.callofduty.com/warzone",
+    "trailerLink": "https://www.youtube.com/watch?v=0E44DClsX5Q",
+    "description": "Warzone is a fast-paced, free-to-play battle royale game featuring tactical gunplay, vehicles, and large-scale maps.",
+    "ratings": "4.6",
+    "downloadsCount": 780000000,
+    "trendingScore": 90.5,
+    "communityLinks": {
+      "discord": "https://discord.gg/warzone",
+      "reddit": "https://www.reddit.com/r/CODWarzone/",
+      "x": "https://x.com/CallofDuty"
+    },
+    "achievements": ["First Blood", "War Hero", "Solo Victory", "Top Sniper"],
+    "lastEvent": {
+      "title": "Warzone World Series 2025",
+      "date": "2025-08-12",
+      "location": {
+        "country": "USA",
+        "city": "Los Angeles",
+        "flag": "🇺🇸"
+      }
+    },
+    "releaseDate": "2020-03-10",
+    "updateVersion": "4.1.2",
+    "lastUpdated": "2025-09-01",
+    "developer": "Infinity Ward",
+    "publisher": "Activision",
+    "gameSize": "120 GB (PC)",
+    "price": "Free",
+    "ageRating": "18+ (PEGI)",
+    "modes": ["Solo", "Duo", "Squad"],
+    "multiplayerSupport": true,
+    "inAppPurchases": true,
+    "tags": ["Shooter", "Action", "Multiplayer", "Battle Royale"],
+    "languages": [
+      { "code": "EN", "flag": "🇬🇧", "name": "English", "region": "Europe" },
+      { "code": "FR", "flag": "🇫🇷", "name": "French", "region": "Europe" },
+      { "code": "DE", "flag": "🇩🇪", "name": "German", "region": "Europe" },
+      { "code": "ES", "flag": "🇪🇸", "name": "Spanish", "region": "Europe" }
+    ],
+    "requirements": {
+      "minimum": {
+        "os": "Windows 10 64-bit",
+        "processor": "Intel Core i5-2500K",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GTX 960",
+        "storage": "125 GB HDD"
+      },
+      "recommended": {
+        "os": "Windows 11 64-bit",
+        "processor": "Intel Core i7-8700K",
+        "memory": "16 GB RAM",
+        "graphics": "NVIDIA RTX 2060",
+        "storage": "125 GB SSD"
+      }
+    },
+    "reviews": [
+      {
+        "username": "AlphaStrike",
+        "userImg": "https://randomuser.me/api/portraits/men/17.jpg",
+        "comment": "Superb gunplay and graphics! Could use faster updates though.",
+        "rating": 4.7
+      },
+      {
+        "username": "TacticalRose",
+        "userImg": "https://randomuser.me/api/portraits/women/56.jpg",
+        "comment": "The teamwork aspect is unmatched. Love the map variety.",
+        "rating": 4.5
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "title": "Valorant",
+    "coverPhoto": "https://media.istockphoto.com/id/1142833670/photo/chiseled-iron-letter-v-lowercase-3d-render-game-or-movie-title-font-isolated-on-black.webp?a=1&b=1&s=612x612&w=0&k=20&c=oHo7SYZin42pacflGSsFMHhCZ05b_OFtj8qM6kLaXaA=",
+    "category": "Tactical Shooter",
+    "platform": ["PC"],
+    "systemSupport": ["Windows"],
+    "downloadLink": "https://playvalorant.com/",
+    "trailerLink": "https://www.youtube.com/watch?v=e_E9W2vsRbQ",
+    "description": "Valorant combines precise shooting mechanics with hero abilities, creating intense 5v5 tactical matches.",
+    "ratings": "4.8",
+    "downloadsCount": 350000000,
+    "trendingScore": 96.2,
+    "communityLinks": {
+      "discord": "https://discord.gg/valorant",
+      "reddit": "https://www.reddit.com/r/VALORANT/",
+      "x": "https://x.com/PlayVALORANT"
+    },
+    "achievements": ["Ace", "Clutch Master", "Spike Defuser"],
+    "lastEvent": {
+      "title": "Valorant Champions Tour 2025",
+      "date": "2025-07-25",
+      "location": {
+        "country": "Germany",
+        "city": "Berlin",
+        "flag": "🇩🇪"
+      }
+    },
+    "releaseDate": "2020-06-02",
+    "updateVersion": "9.3",
+    "lastUpdated": "2025-09-28",
+    "developer": "Riot Games",
+    "publisher": "Riot Games",
+    "gameSize": "32 GB",
+    "price": "Free",
+    "ageRating": "16+ (PEGI)",
+    "modes": ["Competitive", "Unrated", "Deathmatch"],
+    "multiplayerSupport": true,
+    "inAppPurchases": true,
+    "tags": ["FPS", "Team-Based", "Tactical", "Online"],
+    "languages": [
+      { "code": "EN", "flag": "🇬🇧", "name": "English", "region": "Europe" },
+      { "code": "ES", "flag": "🇪🇸", "name": "Spanish", "region": "Europe" },
+      { "code": "KO", "flag": "🇰🇷", "name": "Korean", "region": "Asia" },
+      { "code": "JA", "flag": "🇯🇵", "name": "Japanese", "region": "Asia" }
+    ],
+    "requirements": {
+      "minimum": {
+        "os": "Windows 10 64-bit",
+        "processor": "Intel i3-370M",
+        "memory": "4 GB RAM",
+        "graphics": "Intel HD 3000",
+        "storage": "30 GB HDD"
+      },
+      "recommended": {
+        "os": "Windows 11 64-bit",
+        "processor": "Intel i5-9400F",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GTX 1060",
+        "storage": "30 GB SSD"
+      }
+    },
+    "reviews": [
+      {
+        "username": "NeonFlash",
+        "userImg": "https://randomuser.me/api/portraits/women/43.jpg",
+        "comment": "Addictive and strategic! The agents’ abilities make it unique.",
+        "rating": 4.9
+      },
+      {
+        "username": "HeadshotKing",
+        "userImg": "https://randomuser.me/api/portraits/men/8.jpg",
+        "comment": "Tense matches every time. Great for competitive players.",
+        "rating": 4.8
+      }
+    ]
+  },
+  {
+    "id": "3",
+    "title": "Fortnite",
+    "coverPhoto": "https://plus.unsplash.com/premium_photo-1668902221099-c900487d724a?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8Zm9ydG5pdGUlMjBnYW1pbmd8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=600",
+    "category": "Battle Royale",
+    "platform": ["PC", "Mobile", "Console"],
+    "systemSupport": ["Windows", "macOS", "Android", "PlayStation", "Xbox"],
+    "downloadLink": "https://www.epicgames.com/fortnite/",
+    "trailerLink": "https://www.youtube.com/watch?v=2gUtfBmw86Y",
+    "description": "Fortnite is a colorful battle royale that mixes shooting, building, and creativity with constant live events.",
+    "ratings": "4.6",
+    "downloadsCount": 500000000,
+    "trendingScore": 89.1,
+    "communityLinks": {
+      "discord": "https://discord.gg/fortnite",
+      "reddit": "https://www.reddit.com/r/FortNiteBR/",
+      "x": "https://x.com/FortniteGame"
+    },
+    "achievements": ["Victory Royale", "Builder Pro", "Storm Survivor"],
+    "lastEvent": {
+      "title": "Fortnite Festival 2025",
+      "date": "2025-06-15",
+      "location": {
+        "country": "USA",
+        "city": "New York",
+        "flag": "🇺🇸"
+      }
+    },
+    "releaseDate": "2017-07-25",
+    "updateVersion": "30.1",
+    "lastUpdated": "2025-09-10",
+    "developer": "Epic Games",
+    "publisher": "Epic Games",
+    "gameSize": "40 GB (PC)",
+    "price": "Free",
+    "ageRating": "12+ (PEGI)",
+    "modes": ["Solo", "Duos", "Creative"],
+    "multiplayerSupport": true,
+    "inAppPurchases": true,
+    "tags": ["Shooter", "Creative", "Online Multiplayer"],
+    "languages": [
+      { "code": "EN", "flag": "🇬🇧", "name": "English", "region": "Europe" },
+      { "code": "FR", "flag": "🇫🇷", "name": "French", "region": "Europe" },
+      { "code": "ZH", "flag": "🇨🇳", "name": "Chinese", "region": "Asia" },
+      { "code": "ES", "flag": "🇪🇸", "name": "Spanish", "region": "Europe" }
+    ],
+    "requirements": {
+      "minimum": {
+        "os": "Windows 10 64-bit",
+        "processor": "Core i3 2.4 GHz",
+        "memory": "8 GB RAM",
+        "graphics": "Intel HD 4000",
+        "storage": "40 GB HDD"
+      },
+      "recommended": {
+        "os": "Windows 11 64-bit",
+        "processor": "Core i5 2.8 GHz",
+        "memory": "16 GB RAM",
+        "graphics": "NVIDIA GTX 1060",
+        "storage": "40 GB SSD"
+      }
+    },
+    "reviews": [
+      {
+        "username": "SkyBuilder",
+        "userImg": "https://randomuser.me/api/portraits/men/47.jpg",
+        "comment": "Fun and creative! The events are always entertaining.",
+        "rating": 4.7
+      },
+      {
+        "username": "LunaCraft",
+        "userImg": "https://randomuser.me/api/portraits/women/14.jpg",
+        "comment": "Love the cosmetics, but updates are too frequent!",
+        "rating": 4.4
+      }
+    ]
+  },
+  {
+    "id": "4",
+    "title": "Cyberpunk 2077",
+    "coverPhoto": "https://plus.unsplash.com/premium_photo-1674718013659-6930c469e641?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8Q3liZXJwdW5rJTIwMjA3N3xlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=600",
+    "category": "Action RPG",
+    "platform": ["PC", "PlayStation", "Xbox"],
+    "systemSupport": ["Windows", "macOS", "PlayStation 5", "Xbox Series X/S"],
+    "downloadLink": "https://store.steampowered.com/app/1091500/Cyberpunk_2077/",
+    "trailerLink": "https://www.youtube.com/watch?v=8X2kIfS6fb8",
+    "description": "An open-world, action-adventure RPG set in the dark future of Night City, a dangerous megalopolis obsessed with power, glamor, and ceaseless body modification.",
+    "ratings": "4.1",
+    "downloadsCount": 50000000,
+    "trendingScore": 88.0,
+    "communityLinks": {
+      "discord": "https://discord.gg/cyberpunkgame",
+      "reddit": "https://www.reddit.com/r/cyberpunkgame/",
+      "x": "https://x.com/CyberpunkGame"
+    },
+    "achievements": ["The World", "Temperance", "The Hermit"],
+    "lastEvent": {
+      "title": "Phantom Liberty Launch",
+      "date": "2023-09-26",
+      "location": {
+        "country": "Poland",
+        "city": "Warsaw",
+        "flag": "🇵🇱"
+      }
+    },
+    "releaseDate": "2020-12-09",
+    "updateVersion": "2.1",
+    "lastUpdated": "2025-10-21",
+    "developer": "CD Projekt Red",
+    "publisher": "CD Projekt Red",
+    "gameSize": "70 GB (SSD Recommended)",
+    "price": "$59.99",
+    "ageRating": "18+ (ESRB Mature)",
+    "modes": ["Single-player"],
+    "multiplayerSupport": false,
+    "inAppPurchases": true,
+    "tags": ["RPG", "Sci-Fi", "Open World", "First-Person"],
+    "languages": [
+      { "code": "EN", "flag": "🇬🇧", "name": "English", "region": "Global" }
+    ],
+    "requirements": {
+      "minimum": {
+        "os": "Windows 10 64-bit",
+        "processor": "Core i7-6700",
+        "memory": "12 GB RAM",
+        "graphics": "GeForce GTX 1060 6GB",
+        "storage": "70 GB SSD"
+      },
+      "recommended": {
+        "os": "Windows 10/11 64-bit",
+        "processor": "Core i7-12700",
+        "memory": "16 GB RAM",
+        "graphics": "GeForce RTX 2060 SUPER",
+        "storage": "70 GB SSD"
+      }
+    },
+    "reviews": [
+      {
+        "username": "NetrunnerV",
+        "userImg": "https://randomuser.me/api/portraits/women/1.jpg",
+        "comment": "The world of Night City is incredible and full of memorable characters.",
+        "rating": 4.2
+      }
+    ]
+  },
+  {
+    "id": "5",
+    "title": "The Legend of Zelda",
+    "coverPhoto": "https://images.unsplash.com/photo-1686397141317-4f470cbc5dbb?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8VGhlJTIwTGVnZW5kJTIwb2YlMjBaZWxkYXxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=600",
+    "category": "Action-Adventure",
+    "platform": ["Nintendo Switch"],
+    "systemSupport": ["Nintendo Switch"],
+    "downloadLink": "https://www.nintendo.com/store/products/the-legend-of-zelda-tears-of-the-kingdom-switch/",
+    "trailerLink": "https://www.youtube.com/watch?v=2SNF4M_v7wc",
+    "description": "An expansive action-adventure game where Link explores the vast lands of Hyrule, including floating islands in the sky and the dark Depths below, with new creative abilities like Ultrahand and Fuse.",
+    "ratings": "4.9",
+    "downloadsCount": 20000000,
+    "trendingScore": 92.0,
+    "communityLinks": {
+      "discord": "https://discord.gg/zelda",
+      "reddit": "https://www.reddit.com/r/tearsofthekingdom/",
+      "x": "https://x.com/NintendoAmerica"
+    },
+    "achievements": ["Master Hand", "Sky Diver", "Deep Explorer"],
+    "lastEvent": {
+      "title": "Launch Day",
+      "date": "2023-05-12",
+      "location": {
+        "country": "Japan",
+        "city": "Kyoto",
+        "flag": "🇯🇵"
+      }
+    },
+    "releaseDate": "2023-05-12",
+    "updateVersion": "1.2.1",
+    "lastUpdated": "2025-09-01",
+    "developer": "Nintendo EPD",
+    "publisher": "Nintendo",
+    "gameSize": "16.3 GB",
+    "price": "$69.99",
+    "ageRating": "12+ (PEGI)",
+    "modes": ["Single-player"],
+    "multiplayerSupport": false,
+    "inAppPurchases": false,
+    "tags": ["Adventure", "Open World", "Puzzle", "Exploration"],
+    "languages": [
+      { "code": "EN", "flag": "🇬🇧", "name": "English", "region": "Global" }
+    ],
+    "requirements": {
+      "minimum": {
+        "os": "Nintendo Switch Console",
+        "processor": "N/A",
+        "memory": "N/A",
+        "graphics": "N/A",
+        "storage": "16.3 GB"
+      },
+      "recommended": {
+        "os": "Nintendo Switch OLED",
+        "processor": "N/A",
+        "memory": "N/A",
+        "graphics": "N/A",
+        "storage": "MicroSD Card"
+      }
+    },
+    "reviews": [
+      {
+        "username": "HyruleEngineer",
+        "userImg": "https://randomuser.me/api/portraits/men/2.jpg",
+        "comment": "The new crafting mechanics completely redefine open-world exploration. A masterpiece!",
+        "rating": 5.0
+      }
+    ]
+  },
+  {
+    "id": "6",
+    "title": "Elden Ring",
+    "coverPhoto": "https://images.unsplash.com/photo-1665077713402-ad959854d778?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8RWxkZW4lMjBSaW5nfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600",
+    "category": "Action RPG",
+    "platform": ["PC", "PlayStation", "Xbox"],
+    "systemSupport": ["Windows", "PlayStation 5", "Xbox Series X/S"],
+    "downloadLink": "https://store.steampowered.com/app/1245620/ELDEN_RING/",
+    "trailerLink": "https://www.youtube.com/watch?v=E3Huy2cdih0",
+    "description": "A critically acclaimed dark fantasy action RPG set in the Lands Between, featuring a vast open world, challenging combat, and an epic story co-created with George R. R. Martin.",
+    "ratings": "4.7",
+    "downloadsCount": 30000000,
+    "trendingScore": 91.5,
+    "communityLinks": {
+      "discord": "https://discord.gg/eldenring",
+      "reddit": "https://www.reddit.com/r/Eldenring/",
+      "x": "https://x.com/ELDENRING"
+    },
+    "achievements": ["Elden Lord", "Shardbearer Mohg", "Legendary Armaments"],
+    "lastEvent": {
+      "title": "Shadow of the Erdtree DLC Release",
+      "date": "2024-06-21",
+      "location": {
+        "country": "Japan",
+        "city": "Tokyo",
+        "flag": "🇯🇵"
+      }
+    },
+    "releaseDate": "2022-02-25",
+    "updateVersion": "1.12",
+    "lastUpdated": "2025-10-21",
+    "developer": "FromSoftware, Inc.",
+    "publisher": "Bandai Namco Entertainment",
+    "gameSize": "60 GB",
+    "price": "$59.99",
+    "ageRating": "16+ (PEGI)",
+    "modes": ["Single-player", "Multiplayer"],
+    "multiplayerSupport": true,
+    "inAppPurchases": true,
+    "tags": ["RPG", "Open World", "Dark Fantasy", "Souls-like"],
+    "languages": [
+      { "code": "EN", "flag": "🇬🇧", "name": "English", "region": "Global" }
+    ],
+    "requirements": {
+      "minimum": {
+        "os": "Windows 10",
+        "processor": "INTEL CORE I5-8400",
+        "memory": "12 GB RAM",
+        "graphics": "NVIDIA GEFORCE GTX 1060 3 GB",
+        "storage": "60 GB HDD"
+      },
+      "recommended": {
+        "os": "Windows 10/11",
+        "processor": "INTEL CORE I7-8700K",
+        "memory": "16 GB RAM",
+        "graphics": "NVIDIA GEFORCE GTX 1070 8 GB",
+        "storage": "60 GB SSD"
+      }
+    },
+    "reviews": [
+      {
+        "username": "TarnishedOne",
+        "userImg": "https://randomuser.me/api/portraits/men/3.jpg",
+        "comment": "Challenging but incredibly rewarding. The sheer scale of the world is breathtaking.",
+        "rating": 4.8
+      }
+    ]
+  },
+  {
+    "id": "7",
+    "title": "Genshin Impact",
+    "coverPhoto": "https://images.unsplash.com/photo-1661347999669-e935ec73f76b?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8R2Vuc2hpbiUyMEltcGFjdHxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=600",
+    "category": "Action RPG",
+    "platform": ["PC", "Mobile", "PlayStation"],
+    "systemSupport": ["Windows", "Android", "iOS", "PlayStation 5"],
+    "downloadLink": "https://genshin.hoyoverse.com/en/",
+    "trailerLink": "https://www.youtube.com/watch?v=HLUY1nICQRY",
+    "description": "An open-world adventure RPG set in the fantasy world of Teyvat, featuring elemental combat mechanics and a gacha system for unlocking new characters.",
+    "ratings": "4.5",
+    "downloadsCount": 1000000000,
+    "trendingScore": 95.1,
+    "communityLinks": {
+      "discord": "https://discord.gg/genshinimpact",
+      "reddit": "https://www.reddit.com/r/Genshin_Impact/",
+      "x": "https://x.com/GenshinImpact"
+    },
+    "achievements": [
+      "Adventurer's Ascent",
+      "Elemental Expert",
+      "Wonders of the World"
+    ],
+    "lastEvent": {
+      "title": "Fontaine Launch (v4.0)",
+      "date": "2023-08-16",
+      "location": {
+        "country": "China",
+        "city": "Shanghai",
+        "flag": "🇨🇳"
+      }
+    },
+    "releaseDate": "2020-09-28",
+    "updateVersion": "4.7.0",
+    "lastUpdated": "2025-10-21",
+    "developer": "HoYoverse (miHoYo)",
+    "publisher": "HoYoverse",
+    "gameSize": "32 GB (PC)",
+    "price": "Free",
+    "ageRating": "12+ (PEGI)",
+    "modes": ["Single-player", "Co-op"],
+    "multiplayerSupport": true,
+    "inAppPurchases": true,
+    "tags": ["Gacha", "Open World", "Anime", "Fantasy"],
+    "languages": [
+      { "code": "EN", "flag": "🇬🇧", "name": "English", "region": "Global" }
+    ],
+    "requirements": {
+      "minimum": {
+        "os": "Windows 7 64-bit",
+        "processor": "Intel Core i5",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GeForce GT 1030",
+        "storage": "30 GB HDD"
+      },
+      "recommended": {
+        "os": "Windows 10 64-bit",
+        "processor": "Intel Core i7",
+        "memory": "16 GB RAM",
+        "graphics": "NVIDIA GeForce RTX 2060",
+        "storage": "30 GB SSD"
+      }
+    },
+    "reviews": [
+      {
+        "username": "Traveler_Aether",
+        "userImg": "https://randomuser.me/api/portraits/men/4.jpg",
+        "comment": "Beautiful world and great character designs. Highly addictive exploration!",
+        "rating": 4.6
+      }
+    ]
+  },
+  {
+    "id": "8",
+    "title": "Dota 2",
+    "coverPhoto": "https://media.istockphoto.com/id/1313182621/photo/players-of-the-esports-team-gathered-together-in-the-computer-club-and-watch-the-stream-from.webp?a=1&b=1&s=612x612&w=0&k=20&c=ZpGdI4PHEK52ASmxVGnO2A3tVAGsFT9fsy3H8alFURM=",
+    "category": "MOBA",
+    "platform": ["PC"],
+    "systemSupport": ["Windows", "macOS", "Linux"],
+    "downloadLink": "https://store.steampowered.com/app/570/Dota_2/",
+    "trailerLink": "https://www.youtube.com/watch?v=-cSFPIwMEq4",
+    "description": "A competitive multiplayer online battle arena game where two teams of five players control powerful heroes to destroy the opposing team's Ancient, their main structure.",
+    "ratings": "4.3",
+    "downloadsCount": 50000000,
+    "trendingScore": 85.0,
+    "communityLinks": {
+      "discord": "https://discord.gg/dota2",
+      "reddit": "https://www.reddit.com/r/DotA2/",
+      "x": "https://x.com/DOTA2"
+    },
+    "achievements": [
+      "The International Winner",
+      "Ancient Destroyer",
+      "Last Hitter"
+    ],
+    "lastEvent": {
+      "title": "The International 2025",
+      "date": "2025-09-15",
+      "location": {
+        "country": "Denmark",
+        "city": "Copenhagen",
+        "flag": "🇩🇰"
+      }
+    },
+    "releaseDate": "2013-07-09",
+    "updateVersion": "7.37d",
+    "lastUpdated": "2025-10-21",
+    "developer": "Valve",
+    "publisher": "Valve",
+    "gameSize": "60 GB",
+    "price": "Free",
+    "ageRating": "13+ (ESRB Teen)",
+    "modes": ["Multiplayer"],
+    "multiplayerSupport": true,
+    "inAppPurchases": true,
+    "tags": ["Esports", "Strategy", "Team-Based", "Free-to-Play"],
+    "languages": [
+      { "code": "EN", "flag": "🇬🇧", "name": "English", "region": "Global" }
+    ],
+    "requirements": {
+      "minimum": {
+        "os": "Windows 7",
+        "processor": "Dual core from Intel or AMD at 2.8 GHz",
+        "memory": "4 GB RAM",
+        "graphics": "NVIDIA GeForce 8600/9600GT",
+        "storage": "60 GB HDD"
+      },
+      "recommended": {
+        "os": "Windows 10",
+        "processor": "Quad core from Intel or AMD",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 650",
+        "storage": "60 GB SSD"
+      }
+    },
+    "reviews": [
+      {
+        "username": "Mid_or_Feed",
+        "userImg": "https://randomuser.me/api/portraits/men/5.jpg",
+        "comment": "The greatest competitive depth of any game. Steep learning curve, but addictive.",
+        "rating": 4.5
+      }
+    ]
+  },
+  {
+    "id": "9",
+    "title": "Minecraft",
+    "coverPhoto": "https://images.unsplash.com/photo-1759663173762-29a82ef36daf?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8bWluZWNyYWZ0JTIwZ2FtZXxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=600",
+    "category": "Sandbox",
+    "platform": ["PC", "Mobile", "Console"],
+    "systemSupport": [
+      "Windows",
+      "macOS",
+      "Android",
+      "iOS",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "downloadLink": "https://www.minecraft.net/en-us",
+    "trailerLink": "https://www.youtube.com/watch?v=MmB9b5njVbA",
+    "description": "A game where players can build, explore, and survive in a block-based, procedurally generated 3D world. Features creative building and survival mechanics.",
+    "ratings": "4.7",
+    "downloadsCount": 600000000,
+    "trendingScore": 94.0,
+    "communityLinks": {
+      "discord": "https://discord.gg/minecraft",
+      "reddit": "https://www.reddit.com/r/Minecraft/",
+      "x": "https://x.com/Minecraft"
+    },
+    "achievements": ["The End?", "We Need to Go Deeper", "Getting an Upgrade"],
+    "lastEvent": {
+      "title": "Trails & Tales Update (v1.20)",
+      "date": "2023-06-07",
+      "location": {
+        "country": "Sweden",
+        "city": "Stockholm",
+        "flag": "🇸🇪"
+      }
+    },
+    "releaseDate": "2011-11-18",
+    "updateVersion": "1.21",
+    "lastUpdated": "2025-10-21",
+    "developer": "Mojang Studios",
+    "publisher": "Microsoft Studios",
+    "gameSize": "4 GB (PC)",
+    "price": "$29.99",
+    "ageRating": "7+ (PEGI)",
+    "modes": ["Single-player", "Multiplayer"],
+    "multiplayerSupport": true,
+    "inAppPurchases": true,
+    "tags": ["Sandbox", "Survival", "Creative", "Building"],
+    "languages": [
+      { "code": "EN", "flag": "🇬🇧", "name": "English", "region": "Global" }
+    ],
+    "requirements": {
+      "minimum": {
+        "os": "Windows 10",
+        "processor": "Intel Core i3-3210",
+        "memory": "4 GB RAM",
+        "graphics": "Intel HD Graphics 4000",
+        "storage": "1 GB HDD"
+      },
+      "recommended": {
+        "os": "Windows 10/11",
+        "processor": "Intel Core i5-4690",
+        "memory": "8 GB RAM",
+        "graphics": "GeForce 700 Series or AMD Radeon Rx 200 Series",
+        "storage": "4 GB SSD"
+      }
+    },
+    "reviews": [
+      {
+        "username": "BlockMaster",
+        "userImg": "https://randomuser.me/api/portraits/men/6.jpg",
+        "comment": "The ultimate creative sandbox. Endless possibilities for building and adventure.",
+        "rating": 4.8
+      }
+    ]
+  },
+  {
+    "id": "10",
+    "title": "Grand Theft Auto V",
+    "coverPhoto": "https://images.unsplash.com/photo-1655101987431-6f955c40727e?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8R3JhbmQlMjBUaGVmdCUyMEF1dG8lMjBWfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600",
+    "category": "Action-Adventure",
+    "platform": ["PC", "PlayStation", "Xbox"],
+    "systemSupport": ["Windows", "PlayStation 5", "Xbox Series X/S"],
+    "downloadLink": "https://www.rockstargames.com/gta-v",
+    "trailerLink": "https://www.youtube.com/watch?v=QkkoHAzjnUs",
+    "description": "An open-world action-adventure game with both a deep single-player story and a massive online multiplayer world, GTA Online, set in the state of San Andreas.",
+    "ratings": "4.5",
+    "downloadsCount": 400000000,
+    "trendingScore": 80.0,
+    "communityLinks": {
+      "discord": "https://discord.gg/rockstargames",
+      "reddit": "https://www.reddit.com/r/gtaonline/",
+      "x": "https://x.com/RockstarGames"
+    },
+    "achievements": [
+      "A New Perspective",
+      "The Moment of Truth",
+      "Los Santos Customs"
+    ],
+    "lastEvent": {
+      "title": "GTA Online Summer Update",
+      "date": "2025-07-20",
+      "location": {
+        "country": "USA",
+        "city": "New York",
+        "flag": "🇺🇸"
+      }
+    },
+    "releaseDate": "2013-09-17",
+    "updateVersion": "1.68",
+    "lastUpdated": "2025-10-21",
+    "developer": "Rockstar North",
+    "publisher": "Rockstar Games",
+    "gameSize": "100 GB",
+    "price": "$29.99",
+    "ageRating": "18+ (PEGI)",
+    "modes": ["Single-player", "Multiplayer"],
+    "multiplayerSupport": true,
+    "inAppPurchases": true,
+    "tags": ["Open World", "Crime", "Action", "Online"],
+    "languages": [
+      { "code": "EN", "flag": "🇬🇧", "name": "English", "region": "Global" }
+    ],
+    "requirements": {
+      "minimum": {
+        "os": "Windows 7 64-bit",
+        "processor": "Intel Core 2 Quad Q6600",
+        "memory": "4 GB RAM",
+        "graphics": "NVIDIA 9800 GT 1GB",
+        "storage": "72 GB HDD"
+      },
+      "recommended": {
+        "os": "Windows 10 64-bit",
+        "processor": "Intel Core i5 3470",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GTX 660 2GB",
+        "storage": "72 GB SSD"
+      }
+    },
+    "reviews": [
+      {
+        "username": "OnlineHustler",
+        "userImg": "https://randomuser.me/api/portraits/men/7.jpg",
+        "comment": "The single-player campaign is epic, and GTA Online provides endless fun with friends.",
+        "rating": 4.6
+      }
+    ]
+  },
+  {
+    "id": "11",
+    "title": "The Sims 4",
+    "coverPhoto": "https://images.unsplash.com/photo-1693848197332-ec82270f3ebf?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8VGhlJTIwU2ltcyUyMDR8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=600",
+    "category": "Life Simulation",
+    "platform": ["PC", "PlayStation", "Xbox"],
+    "systemSupport": ["Windows", "macOS", "PlayStation 4", "Xbox One"],
+    "downloadLink": "https://www.ea.com/games/the-sims/the-sims-4",
+    "trailerLink": "https://www.youtube.com/watch?v=DyNv44QR14g",
+    "description": "A life simulation game that allows players to create and control virtual people called 'Sims,' managing their lives, careers, and relationships.",
+    "ratings": "4.2",
+    "downloadsCount": 70000000,
+    "trendingScore": 82.5,
+    "communityLinks": {
+      "discord": "https://discord.gg/thesims",
+      "reddit": "https://www.reddit.com/r/thesims/",
+      "x": "https://x.com/TheSims"
+    },
+    "achievements": ["Splish Splash", "All-Nighter", "Makin' Friends"],
+    "lastEvent": {
+      "title": "Base Game Free-to-Play Announcement",
+      "date": "2022-10-18",
+      "location": {
+        "country": "USA",
+        "city": "Redwood Shores",
+        "flag": "🇺🇸"
+      }
+    },
+    "releaseDate": "2014-09-02",
+    "updateVersion": "1.107",
+    "lastUpdated": "2025-10-21",
+    "developer": "Maxis",
+    "publisher": "Electronic Arts (EA)",
+    "gameSize": "18 GB",
+    "price": "Free (Base Game)",
+    "ageRating": "12+ (PEGI)",
+    "modes": ["Single-player"],
+    "multiplayerSupport": false,
+    "inAppPurchases": true,
+    "tags": ["Simulation", "Life", "Casual", "Building"],
+    "languages": [
+      { "code": "EN", "flag": "🇬🇧", "name": "English", "region": "Global" }
+    ],
+    "requirements": {
+      "minimum": {
+        "os": "Windows 10 64-bit",
+        "processor": "Intel Core i3-3220",
+        "memory": "4 GB RAM",
+        "graphics": "NVIDIA GeForce 6600",
+        "storage": "26 GB HDD"
+      },
+      "recommended": {
+        "os": "Windows 10 64-bit",
+        "processor": "Intel Core i5",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GTX 650",
+        "storage": "26 GB SSD"
+      }
+    },
+    "reviews": [
+      {
+        "username": "SimQueen",
+        "userImg": "https://randomuser.me/api/portraits/women/8.jpg",
+        "comment": "The best creative freedom in any life sim. Customization is top-tier.",
+        "rating": 4.3
+      }
+    ]
+  },
+  {
+    "id": "12",
+    "title": "EA Sports FC 26",
+    "coverPhoto": "https://images.unsplash.com/photo-1720716429160-b7cd499314b0?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8RUElMjBTcG9ydHMlMjBGQyUyMDI2fGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600",
+    "category": "Sports",
+    "platform": ["PC", "PlayStation", "Xbox", "Nintendo Switch"],
+    "systemSupport": [
+      "Windows",
+      "PlayStation 5",
+      "Xbox Series X/S",
+      "Nintendo Switch"
+    ],
+    "downloadLink": "https://www.ea.com/games/ea-sports-fc/fc-26",
+    "trailerLink": "https://www.youtube.com/watch?v=TSi0iJYSQ24",
+    "description": "The latest installment in the world-leading football simulation series, featuring updated rosters, new career modes, and enhanced Frostbite engine realism.",
+    "ratings": "4.0",
+    "downloadsCount": 15000000,
+    "trendingScore": 87.0,
+    "communityLinks": {
+      "discord": "https://discord.gg/easportsfc",
+      "reddit": "https://www.reddit.com/r/EASportsFC/",
+      "x": "https://x.com/EASPORTSFC"
+    },
+    "achievements": ["Ultimate Winner", "Goal Scorer", "Career Legend"],
+    "lastEvent": {
+      "title": "Early Access Launch",
+      "date": "2025-09-23",
+      "location": {
+        "country": "USA",
+        "city": "Orlando",
+        "flag": "🇺🇸"
+      }
+    },
+    "releaseDate": "2025-09-26",
+    "updateVersion": "1.02",
+    "lastUpdated": "2025-10-21",
+    "developer": "EA Vancouver & EA Romania",
+    "publisher": "Electronic Arts (EA)",
+    "gameSize": "60 GB",
+    "price": "$69.99",
+    "ageRating": "3+ (PEGI)",
+    "modes": ["Single-player", "Multiplayer"],
+    "multiplayerSupport": true,
+    "inAppPurchases": true,
+    "tags": ["Football", "Sports", "Simulation", "Online Multiplayer"],
+    "languages": [
+      { "code": "EN", "flag": "🇬🇧", "name": "English", "region": "Global" }
+    ],
+    "requirements": {
+      "minimum": {
+        "os": "Windows 10 64-bit",
+        "processor": "Intel Core i5-6600K",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 1050 Ti",
+        "storage": "100 GB HDD"
+      },
+      "recommended": {
+        "os": "Windows 10 64-bit",
+        "processor": "Intel Core i7-6700",
+        "memory": "12 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 1660",
+        "storage": "100 GB SSD"
+      }
+    },
+    "reviews": [
+      {
+        "username": "UT_Addict",
+        "userImg": "https://randomuser.me/api/portraits/men/9.jpg",
+        "comment": "Ultimate Team is as addicting as ever, but the career mode improvements are welcome.",
+        "rating": 4.0
+      }
+    ]
+  },
+  {
+    "id": "13",
+    "title": "Rocket League",
+    "coverPhoto": "https://images.unsplash.com/photo-1575553164146-5d3f33e45af6?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8Um9ja2V0JTIwTGVhZ3VlfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600",
+    "category": "Sports",
+    "platform": ["PC", "PlayStation", "Xbox", "Nintendo Switch"],
+    "systemSupport": [
+      "Windows",
+      "PlayStation 4/5",
+      "Xbox One/Series X/S",
+      "Nintendo Switch"
+    ],
+    "downloadLink": "https://www.rocketleague.com/",
+    "trailerLink": "https://www.youtube.com/watch?v=SgSX3gOrj60",
+    "description": "A high-powered hybrid of arcade-style soccer and vehicular mayhem with easy-to-understand controls and fluid, physics-driven competition.",
+    "ratings": "4.4",
+    "downloadsCount": 150000000,
+    "trendingScore": 81.0,
+    "communityLinks": {
+      "discord": "https://discord.gg/rocketleague",
+      "reddit": "https://www.reddit.com/r/RocketLeague/",
+      "x": "https://x.com/RocketLeague"
+    },
+    "achievements": ["Champion", "Savage!", "Stocked"],
+    "lastEvent": {
+      "title": "Season 17 Launch",
+      "date": "2025-09-04",
+      "location": {
+        "country": "USA",
+        "city": "San Diego",
+        "flag": "🇺🇸"
+      }
+    },
+    "releaseDate": "2015-07-07",
+    "updateVersion": "2.33",
+    "lastUpdated": "2025-10-21",
+    "developer": "Psyonix",
+    "publisher": "Epic Games",
+    "gameSize": "25 GB",
+    "price": "Free",
+    "ageRating": "3+ (PEGI)",
+    "modes": ["Multiplayer"],
+    "multiplayerSupport": true,
+    "inAppPurchases": true,
+    "tags": ["Sports", "Racing", "Arcade", "Multiplayer"],
+    "languages": [
+      { "code": "EN", "flag": "🇬🇧", "name": "English", "region": "Global" }
+    ],
+    "requirements": {
+      "minimum": {
+        "os": "Windows 7 64-bit",
+        "processor": "Dual Core 2.4 GHz",
+        "memory": "4 GB RAM",
+        "graphics": "NVIDIA GTX 260",
+        "storage": "20 GB HDD"
+      },
+      "recommended": {
+        "os": "Windows 10 64-bit",
+        "processor": "Quad Core 3.0 GHz",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GTX 1060",
+        "storage": "20 GB SSD"
+      }
+    },
+    "reviews": [
+      {
+        "username": "AerialAce",
+        "userImg": "https://randomuser.me/api/portraits/men/10.jpg",
+        "comment": "Simple to learn, impossible to master. The perfect competitive game.",
+        "rating": 4.5
+      }
+    ]
+  },
+  {
+    "id": "14",
+    "title": "Among Us",
+    "coverPhoto": "https://images.unsplash.com/photo-1656058346173-819b9f442e76?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8QW1vbmclMjBVc3xlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=600",
+    "category": "Party/Social Deduction",
+    "platform": ["PC", "Mobile", "Console"],
+    "systemSupport": [
+      "Windows",
+      "Android",
+      "iOS",
+      "Nintendo Switch",
+      "PlayStation",
+      "Xbox"
+    ],
+    "downloadLink": "https://store.steampowered.com/app/945360/Among_Us/",
+    "trailerLink": "https://www.youtube.com/watch?v=0YKjFoGxbec",
+    "description": "A game of teamwork and betrayal, where crewmates work to complete tasks while Impostors secretly sabotage and kill everyone.",
+    "ratings": "4.3",
+    "downloadsCount": 500000000,
+    "trendingScore": 79.5,
+    "communityLinks": {
+      "discord": "https://discord.gg/innersloth",
+      "reddit": "https://www.reddit.com/r/AmongUs/",
+      "x": "https://x.com/AmongUsGame"
+    },
+    "achievements": ["Task Master", "Sabotage Master", "The Shapeshifter"],
+    "lastEvent": {
+      "title": "The Fungle Map Release",
+      "date": "2023-10-24",
+      "location": {
+        "country": "USA",
+        "city": "Redmond",
+        "flag": "🇺🇸"
+      }
+    },
+    "releaseDate": "2018-11-16",
+    "updateVersion": "2024.3.0",
+    "lastUpdated": "2025-10-21",
+    "developer": "Innersloth",
+    "publisher": "Innersloth",
+    "gameSize": "250 MB",
+    "price": "$4.99",
+    "ageRating": "7+ (PEGI)",
+    "modes": ["Multiplayer"],
+    "multiplayerSupport": true,
+    "inAppPurchases": true,
+    "tags": ["Party", "Social Deduction", "Co-op", "Casual"],
+    "languages": [
+      { "code": "EN", "flag": "🇬🇧", "name": "English", "region": "Global" }
+    ],
+    "requirements": {
+      "minimum": {
+        "os": "Windows 7 64-bit",
+        "processor": "Intel Pentium",
+        "memory": "1 GB RAM",
+        "graphics": "DirectX 10 compatible",
+        "storage": "250 MB HDD"
+      },
+      "recommended": {
+        "os": "Windows 10 64-bit",
+        "processor": "Intel Core i3",
+        "memory": "2 GB RAM",
+        "graphics": "DirectX 11 compatible",
+        "storage": "250 MB SSD"
+      }
+    },
+    "reviews": [
+      {
+        "username": "ImposterSus",
+        "userImg": "https://randomuser.me/api/portraits/women/9.jpg",
+        "comment": "Chaos and fun! A great game to play with a group of friends.",
+        "rating": 4.4
+      }
+    ]
+  },
+  {
+    "id": "15",
+    "title": "Apex Legends",
+    "coverPhoto": "https://plus.unsplash.com/premium_photo-1725455965043-5328242aaa0f?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8QXBleCUyMExlZ2VuZHN8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=600",
+    "category": "Battle Royale",
+    "platform": ["PC", "PlayStation", "Xbox", "Nintendo Switch"],
+    "systemSupport": [
+      "Windows",
+      "PlayStation 5",
+      "Xbox Series X/S",
+      "Nintendo Switch"
+    ],
+    "downloadLink": "https://www.ea.com/games/apex-legends",
+    "trailerLink": "https://www.youtube.com/watch?v=oQtHENM_GZU",
+    "description": "A free-to-play squad-based battle royale shooter where legendary competitors fight for fame and fortune on the fringes of the Frontier.",
+    "ratings": "4.4",
+    "downloadsCount": 100000000,
+    "trendingScore": 89.0,
+    "communityLinks": {
+      "discord": "https://discord.gg/apexlegends",
+      "reddit": "https://www.reddit.com/r/apexlegends/",
+      "x": "https://x.com/PlayApex"
+    },
+    "achievements": ["Apex Predator", "Master of All", "Well Rounded"],
+    "lastEvent": {
+      "title": "Season 25 Launch",
+      "date": "2025-10-01",
+      "location": {
+        "country": "USA",
+        "city": "Los Angeles",
+        "flag": "🇺🇸"
+      }
+    },
+    "releaseDate": "2019-02-04",
+    "updateVersion": "25.0",
+    "lastUpdated": "2025-10-21",
+    "developer": "Respawn Entertainment",
+    "publisher": "Electronic Arts (EA)",
+    "gameSize": "70 GB",
+    "price": "Free",
+    "ageRating": "16+ (PEGI)",
+    "modes": ["Trios", "Duos", "Ranked"],
+    "multiplayerSupport": true,
+    "inAppPurchases": true,
+    "tags": ["Battle Royale", "Shooter", "FPS", "Team-Based"],
+    "languages": [
+      { "code": "EN", "flag": "🇬🇧", "name": "English", "region": "Global" }
+    ],
+    "requirements": {
+      "minimum": {
+        "os": "Windows 10 64-bit",
+        "processor": "Intel Core i3-6300",
+        "memory": "6 GB RAM",
+        "graphics": "NVIDIA GeForce GT 640",
+        "storage": "56 GB HDD"
+      },
+      "recommended": {
+        "os": "Windows 10 64-bit",
+        "processor": "Intel Core i5-3570K",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 970",
+        "storage": "56 GB SSD"
+      }
+    },
+    "reviews": [
+      {
+        "username": "LegendHunter",
+        "userImg": "https://randomuser.me/api/portraits/men/11.jpg",
+        "comment": "Fast-paced and tactical. The Legend abilities add a great layer of strategy to the BR genre.",
+        "rating": 4.5
+      }
+    ]
+  },
+  {
+    "id": "16",
+    "title": "Animal Crossing: New Horizons",
+    "coverPhoto": "https://images.unsplash.com/photo-1585857188938-2f7ae5afb6f8?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8QW5pbWFsJTIwQ3Jvc3NpbmclM0ElMjBOZXclMjBIb3Jpem9uc3xlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=600",
+    "category": "Social Simulation",
+    "platform": ["Nintendo Switch"],
+    "systemSupport": ["Nintendo Switch"],
+    "downloadLink": "https://www.nintendo.com/store/products/animal-crossing-new-horizons-switch/",
+    "trailerLink": "https://www.youtube.com/watch?v=_3YNL0OWio0",
+    "description": "An escapist social simulation game where the player moves to a deserted island and gradually develops it into a community of anthropomorphic animals.",
+    "ratings": "4.8",
+    "downloadsCount": 45000000,
+    "trendingScore": 83.0,
+    "communityLinks": {
+      "discord": "https://discord.gg/animalcrossing",
+      "reddit": "https://www.reddit.com/r/AnimalCrossing/",
+      "x": "https://x.com/animalcrossing"
+    },
+    "achievements": ["Island Tycoon", "Bugs and Fishes", "Fashionista"],
+    "lastEvent": {
+      "title": "Happy Home Paradise DLC",
+      "date": "2021-11-05",
+      "location": {
+        "country": "Japan",
+        "city": "Kyoto",
+        "flag": "🇯🇵"
+      }
+    },
+    "releaseDate": "2020-03-20",
+    "updateVersion": "2.0.5",
+    "lastUpdated": "2025-05-20",
+    "developer": "Nintendo EAD",
+    "publisher": "Nintendo",
+    "gameSize": "6.2 GB",
+    "price": "$59.99",
+    "ageRating": "3+ (PEGI)",
+    "modes": ["Single-player", "Multiplayer"],
+    "multiplayerSupport": true,
+    "inAppPurchases": false,
+    "tags": ["Simulation", "Relaxing", "Life Sim", "Cute"],
+    "languages": [
+      { "code": "EN", "flag": "🇬🇧", "name": "English", "region": "Global" }
+    ],
+    "requirements": {
+      "minimum": {
+        "os": "Nintendo Switch Console",
+        "processor": "N/A",
+        "memory": "N/A",
+        "graphics": "N/A",
+        "storage": "6.2 GB"
+      },
+      "recommended": {
+        "os": "Nintendo Switch OLED",
+        "processor": "N/A",
+        "memory": "N/A",
+        "graphics": "N/A",
+        "storage": "MicroSD Card"
+      }
+    },
+    "reviews": [
+      {
+        "username": "IslandPlanner",
+        "userImg": "https://randomuser.me/api/portraits/women/10.jpg",
+        "comment": "The perfect relaxing game to escape with. Customizing my island is so satisfying.",
+        "rating": 4.9
+      }
+    ]
+  }
+]

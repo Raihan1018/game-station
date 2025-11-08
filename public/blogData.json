@@ -1,0 +1,112 @@
+[
+  {
+    "id": "1",
+    "title": "Top 10 FPS Games in 2025",
+    "author": "GamerX",
+    "authorImg": "https://randomuser.me/api/portraits/men/32.jpg",
+    "date": "2025-10-15",
+    "coverPhoto": "https://plus.unsplash.com/premium_photo-1682097234698-eb9040b2072d?ixlib=rb-4.1.0&auto=format&fit=crop&w=600&q=60",
+    "excerpt": "Explore the best first-person shooter games dominating the gaming world in 2025.",
+    "description": "In 2025, FPS games have evolved to new levels of realism and strategy. From futuristic combat to advanced AI enemies, games like Call of Duty: Future Warfare and Valorant X lead the charge. Players now enjoy deeper storylines and enhanced online modes, redefining what FPS gaming means.",
+    "tags": ["FPS", "Top 10", "2025"]
+  },
+  {
+    "id": "2",
+    "title": "The Rise of Battle Royale Games",
+    "author": "PixelQueen",
+    "authorImg": "https://randomuser.me/api/portraits/women/45.jpg",
+    "date": "2025-09-22",
+    "coverPhoto": "https://plus.unsplash.com/premium_photo-1698238183437-ded9f3a52bdd?ixlib=rb-4.1.0&auto=format&fit=crop&w=600&q=60",
+    "excerpt": "Battle Royale games have taken the world by storm. Learn why players can't get enough of these last-man-standing adventures.",
+    "description": "Battle Royale games continue to dominate the charts with intense survival modes and real-time multiplayer experiences. Titles like Fortnite and PUBG 2.0 innovate with dynamic maps, real weather systems, and evolving challenges that keep players hooked.",
+    "tags": ["Battle Royale", "Gaming Trends"]
+  },
+  {
+    "id": "3",
+    "title": "Top Gaming Setups for Streamers",
+    "author": "TechGuru",
+    "authorImg": "https://randomuser.me/api/portraits/men/56.jpg",
+    "date": "2025-08-30",
+    "coverPhoto": "https://images.unsplash.com/photo-1598550463415-d397fdddc3e0?ixlib=rb-4.1.0&auto=format&fit=crop&w=600&q=60",
+    "excerpt": "A guide to the best gaming setups for streamers, including monitors, keyboards, and accessories.",
+    "description": "For streamers, a great setup means balance and performance. The top setups now feature 240Hz monitors, ergonomic chairs, studio-grade microphones, and LED lighting systems that enhance both comfort and visuals.",
+    "tags": ["Setup", "Streaming", "Tech"]
+  },
+  {
+    "id": "4",
+    "title": "Must-Play RPGs of the Year",
+    "author": "LoreMaster",
+    "authorImg": "https://randomuser.me/api/portraits/women/61.jpg",
+    "date": "2025-10-01",
+    "coverPhoto": "https://media.istockphoto.com/id/2195290904/photo/table-top-view-of-roleplaying-game-dice-and-character-sheets.webp?a=1&b=1&s=612x612&w=0&k=20&c=WBBfeT2O4GgPpQfW-lfCVU8xM5Qq4wTtIRkn2IMTrnw=",
+    "excerpt": "Dive into expansive worlds and complex narratives with the most critically acclaimed RPGs released this year.",
+    "description": "Role-Playing Games (RPGs) in 2025 are pushing boundaries with procedural generation and player-driven choices that truly affect the world. Games like 'Aethelgard Chronicles' and 'Cyberpunk Odyssey' feature massive open worlds, branching storylines, and customizable character classes, offering hundreds of hours of immersive gameplay.",
+    "tags": ["RPG", "Fantasy", "Open World"]
+  },
+  {
+    "id": "5",
+    "title": "The Future of Esports: Beyond the Hype",
+    "author": "EsportsAnalyst",
+    "authorImg": "https://randomuser.me/api/portraits/men/7.jpg",
+    "date": "2025-09-10",
+    "coverPhoto": "https://images.unsplash.com/photo-1662499839993-0cc2b441b0f8?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8VGhlJTIwRnV0dXJlJTIwb2YlMjBFc3BvcnRzJTNBJTIwQmV5b25kJTIwdGhlJTIwSHlwZXxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=1000",
+    "excerpt": "An in-depth look at the business and competitive landscape of professional video gaming in the next decade.",
+    "description": "Esports continues its monumental growth, moving into mainstream media with major sponsorship deals and dedicated arenas. The focus has shifted toward player well-being, better governance, and diversified revenue streams, including exclusive streaming content and augmented reality fan experiences during live tournaments.",
+    "tags": ["Esports", "Gaming Industry", "Competitive Gaming"]
+  },
+  {
+    "id": "6",
+    "title": "Hidden Gems: Best Indie Games of 2025",
+    "author": "TheExplorer",
+    "authorImg": "https://randomuser.me/api/portraits/women/18.jpg",
+    "date": "2025-08-15",
+    "coverPhoto": "https://images.unsplash.com/photo-1564903836127-636373d9a474?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8SGlkZGVuJTIwR2VtcyUzQSUyMEJlc3QlMjBJbmRpZSUyMEdhbWVzJTIwb2YlMjAyMDI1fGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=1000",
+    "excerpt": "Discover the innovative and unique titles created by small development teams that are making a huge impact.",
+    "description": "Indie games are the powerhouse of creativity in 2025, offering fresh perspectives away from AAA franchises. Titles like 'Starbound Drifter' (a rogue-lite space adventure) and 'Echoes of the Past' (a narrative puzzle game) are celebrated for their distinctive art styles, innovative mechanics, and deep emotional resonance.",
+    "tags": ["Indie", "Unique", "PC Gaming"]
+  },
+  {
+    "id": "7",
+    "title": "The Dominance of Mobile Gaming: 2025 Report",
+    "author": "PocketGamer",
+    "authorImg": "https://randomuser.me/api/portraits/men/1.jpg",
+    "date": "2025-10-20",
+    "coverPhoto": "https://plus.unsplash.com/premium_photo-1661661369132-ad8a6be9e5f4?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8aGUlMjBEb21pbmFuY2UlMjBvZiUyME1vYmlsZSUyMEdhbWluZyUzQSUyMDIwMjUlMjBSZXBvcnR8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=1000",
+    "excerpt": "How 'Honkai: Star Rail' and 'Genshin Impact' paved the way for AAA-quality experiences on smartphones.",
+    "description": "Mobile gaming has solidified its position as the largest gaming market, driven by powerful smartphones and 5G connectivity. The trend is moving towards cross-platform titles like 'Valorant Mobile' and 'Genshin Impact' that deliver console-quality graphics and deep monetization strategies, making them highly profitable.",
+    "tags": ["Mobile Gaming", "5G", "Market Trends"]
+  },
+  {
+    "id": "8",
+    "title": "Best Gaming Laptops of the Year: Performance vs. Portability",
+    "author": "HardwareReview",
+    "authorImg": "https://randomuser.me/api/portraits/women/2.jpg",
+    "date": "2025-09-05",
+    "coverPhoto": "https://images.unsplash.com/photo-1684127987312-43455fd95925?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8QmVzdCUyMEdhbWluZyUyMExhcHRvcHN8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=1000",
+    "excerpt": "A head-to-head comparison of the latest machines, including the Razer Blade 16 and HP Omen Max 16.",
+    "description": "The 2025 lineup of gaming laptops features a battle between raw power and thin-and-light designs. The top models, such as the Razer Blade 16 and HP Omen Max 16, now integrate NVIDIA's RTX 50-series GPUs and Intel's Core Ultra 9 processors, delivering desktop-level performance in a highly portable chassis.",
+    "tags": ["Hardware", "Laptops", "Reviews", "Tech"]
+  },
+  {
+    "id": "9",
+    "title": "The Cloud Gaming Revolution: Instant Access is King",
+    "author": "NetworkNerd",
+    "authorImg": "https://randomuser.me/api/portraits/men/3.jpg",
+    "date": "2025-09-11",
+    "coverPhoto": "https://images.unsplash.com/photo-1640695254597-7ee90eed00fb?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8Q2xvdWQlMjBHYW1pbmd8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=1000",
+    "excerpt": "How services like Xbox Cloud Gaming and GeForce NOW are changing player habits with zero-download play.",
+    "description": "Cloud gaming's primary appeal is instant access, which is becoming a core feature of platforms like Xbox Game Pass. Advances in AI-driven edge computing and 5G networks have drastically reduced latency, making high-fidelity streaming reliable on almost any device and shifting the focus from hardware specs to service quality.",
+    "tags": ["Cloud Gaming", "Tech", "Subscription", "5G"]
+  },
+  {
+    "id": "10",
+    "title": "VR/AR Gaming in 2026: The New Frontier of Immersion",
+    "author": "ImmersedReality",
+    "authorImg": "https://randomuser.me/api/portraits/women/4.jpg",
+    "date": "2025-10-07",
+    "coverPhoto": "https://images.unsplash.com/photo-1758874572979-bd0f18d34565?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8VlIlMkZBUiUyMEdhbWluZ3xlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=1000",
+    "excerpt": "A look at the upcoming VR and Mixed Reality games and hardware that promise true next-gen experiences.",
+    "description": "The VR/AR space is converging, with upcoming headsets focusing on Mixed Reality (MR) to blend real and virtual worlds. Software is following suit, with highly anticipated titles like 'Deadpool VR' and 'Into The Radius 2' leveraging new haptic feedback and eye-tracking technology for unparalleled immersion in 2026.",
+    "tags": ["VR", "AR", "Mixed Reality", "Immersive"]
+  }
+]
